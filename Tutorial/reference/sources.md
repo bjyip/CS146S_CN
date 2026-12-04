@@ -201,6 +201,19 @@ python Tutorial/scripts/pdf_review.py "Resource/Fall2025/week09-1121-resolve-gue
 | [Codex authentication](https://developers.openai.com/codex/authentication) | 官方链接，本轮读取返回 403 | 仅登记；不据此写入当前套餐资格或认证步骤 |
 | [非官方开通补充页](../../Resource/Claude-Code%E5%85%85%E5%80%BC/README.md) | 本地商业页，已阅读 | 08 凭据安全案例；不推荐第三方会话提交，不验证购买与价格，不作为官方资格依据 |
 
+## 前端转 AI 应用开发扩展
+
+[转型实践](../chapters/pratic/frontend-to-ai.md)使用路线图选题，以下正文用于核对机制；案例、假数据和验收规则由教程编写，不是原课指定材料，不计课程覆盖与评分。来源正文已获取不等于运行过文档示例。
+
+| 来源 | 使用范围 |
+| --- | --- |
+| [Week 2 本地说明](../chapters/pratic/week2/README.md)及[实现](../chapters/pratic/week2/app/services/extract.py) | 现有 Qwen 请求、工具参数校验与错误边界；保存的原笔记与待实现的行动项记录不同。供应商配置沿用本地说明，不新增未经实测的参数。 |
+| [LangGraph 概览](https://docs.langchain.com/oss/python/langgraph/overview)、[持久化](https://docs.langchain.com/oss/python/langgraph/persistence)、[记忆](https://docs.langchain.com/oss/python/concepts/memory) | 已取得文字正文；用于框架职责、检查点和跨会话存储的区别。未安装或验证框架。 |
+| [LangChain 检索架构](https://docs.langchain.com/oss/python/langchain/retrieval)、[SQL Agent 示例](https://docs.langchain.com/oss/python/langchain/sql-agent) | 已取得文字正文；前者用于固定与动态检索，后者用于区分查询生成与执行。离线练习不执行任意生成的 SQL，也不量测真实检索模型。 |
+| [Anthropic：Building effective agents](https://www.anthropic.com/research/building-effective-agents) | 已取得文字正文；用于固定并行与动态委派的对照。历史文章不当当前 SDK 指南。 |
+| [Microsoft Learn：领域分析](https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis) | 已取得文字正文；用于统一术语和限界上下文，不把微服务变成练习要求。 |
+| 多模态官方入口 | [OpenAI 图像指南](https://platform.openai.com/docs/guides/images-vision) 返回 403；[Gemini 图像指南](https://ai.google.dev/gemini-api/docs/image-understanding)和[语音转写指南](https://developers.openai.com/api/docs/guides/speech-to-text)未取得正文。先用自拟的 OCR/转写结果练证据核查，不写厂商调用参数。 |
+
 ## 6. 2026 课堂资料与未读外链
 
 以下入口逐项来自当前根 README。2026-11-04 已取得三份文字转写，其他材料没有据此自动标记已读。Google Slides 公开文字导出传输错误、Drive 原入口超时的既有状态保留，本次未重新读取全部课堂外链。2026-11-05 指定视频页及英文字幕/列表未取得文字，X 请求传输错误或超时；作者其他文章不证明原帖已读。不证明链接永久失效，不绕认证，未读资料不生成摘要。

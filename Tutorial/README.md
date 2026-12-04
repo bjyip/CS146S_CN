@@ -15,8 +15,9 @@
 
 | 你想做什么 | 入口 |
 | --- | --- |
+| 我会前端，想做 AI 应用 | [前端转 AI 应用开发](chapters/pratic/frontend-to-ai.md)：从现有网页接入真实模型，做到可确认、可评测的交付 |
 | 只读与纸面自测 | 从[第 00 章](chapters/00-foundations.md)开始，不安装工具 |
-| 不用 Key，运行离线实验 | 从仓库根目录运行 `python Tutorial/chapters/pratic/agent_lab.py`；预期看到正常、冲突恢复、预算停止三条轨迹，只验证模拟流程 |
+| 不用 Key，运行离线实验 | [行动项离线实验](chapters/pratic/README.md#离线实验)：练习证据检索、预算停止、审批与恢复 |
 | 用远程 API 练习 | 进入 `Tutorial/chapters/pratic`，按[自学目录说明](chapters/pratic/README.md)配置后运行 `poetry run python week1/k_shot_prompting.py`；预期看到一次可判定的练习结果，不代表总体模型质量 |
 | 查某份课程材料 | [中文阅读笔记](reading-notes/README.md)，按年份和周次查找 |
 | 动手练习 | [实验与规格模板](reference/templates.md) |

@@ -2,16 +2,18 @@
 
 这里是中文教程的自学改编，不是 2025 或 2026 原作业目录。只想读原理时回到[教程首页](../../README.md)。
 
+会前端、想动手做 AI 应用？走[前端转 AI 应用开发](frontend-to-ai.md)：复用 Week 2 网页和 Qwen 接口，独立完成候选确认、保存和知识引用；也可先跑其中的无 Key 实验。
+
 ## 离线实验
 
 从仓库根目录运行，需要 Python 3.10+，建议使用已配置的 3.12。不需要 Poetry、API Key 或 Ollama。
 
 ```powershell
-python Tutorial/chapters/pratic/agent_lab.py
-python -B -m unittest discover -s Tutorial/chapters/pratic -p test_labs.py -v
+python -X utf8 -B Tutorial/chapters/pratic/ai_app_lab.py all
+python -B -m unittest discover -s Tutorial/chapters/pratic -p test_ai_app_lab.py -v
 ```
 
-第一条显示三条排序轨迹，第二条运行确定性测试。这些结果验证本地模拟程序，不代表真实模型会做出同样的决策。参见[第 02 章](../02-coding-agent.md)。
+第一条显示检索、保存与恢复、选学扩展三个场景，第二条运行确定性测试。这些结果验证本地流程，不代表真实模型会做出同样的决策。
 
 ## 远程 API 练习
 
@@ -33,15 +35,13 @@ poetry run python week1/k_shot_prompting.py
 
 ## 贯穿项目：行动项提取器
 
-这是[第 03 章规格练习](../03-context-spec.md#可运行检查点从规格到行动项项目)之后的起点，后续按[第 10 章里程碑](../10-capstone.md#2-五个交付里程碑)扩展，不是完整项目。`preview` 只读取固定假会议的候选，**不写数据库**；`save` 保存的是人亲自确认并传入的文字，不会自动接收候选。下面的例子把候选中的「日志」修订为「登录日志」。从仓库根目录运行，把数据库路径换成专用的空练习路径，不使用业务库。
+这是[第 03 章规格练习](../03-context-spec.md#可运行检查点从规格到行动项项目)之后的起点，不是完整项目。先运行 `workflow` 观察固定候选如何获批、写入和核对，再按[第 10 章里程碑](../10-capstone.md#2-五个交付里程碑)扩展。
 
 ```powershell
-python -X utf8 Tutorial/chapters/pratic/action_items.py preview
-python -X utf8 Tutorial/chapters/pratic/action_items.py --db "$env:TEMP/cs146s-action-items.sqlite3" save --confirm "明天检查登录日志"
-python -X utf8 Tutorial/chapters/pratic/action_items.py --db "$env:TEMP/cs146s-action-items.sqlite3" list
+python -X utf8 -B Tutorial/chapters/pratic/ai_app_lab.py workflow
 ```
 
-预期：第一条只显示候选；第二条返回新记录 ID；第三条启动新进程，仍能读取同一个 ID 和修订后的文本。省略 `--confirm` 应报错，不能写入；同一库重复保存会产生新记录，目前没有幂等保证。在第一条 `preview` 末尾加 `--simulate-failure`，可核对 `source` 为 `fixture_rule`、`error` 为 `simulated_timeout`；这条路径也不写库。
+预期：未获批返回 `needs_approval`；回执丢失后重新核对返回 `reconciled`，再次执行返回 `already_saved`。CLI 在同一进程演示，离线测试另起子进程复核。实际网页与真实提取从 [Week 2](week2/README.md) 起步，Week 2 本身不保存行动项。
 
 | 接下来做什么 | 对应章节与证据 |
 | --- | --- |
