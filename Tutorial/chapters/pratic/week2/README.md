@@ -12,6 +12,36 @@ poetry run python -m uvicorn week2.app.main:app --reload --port 8001
 
 阅读顺序：[网页](frontend/index.html)发请求 → [路由](app/routers/notes.py)处理参数 → [提取函数](app/services/extract.py)识别标记 → 勾选保存时由[数据库模块](app/db.py)写入。FastAPI 应用从[入口文件](app/main.py)加载路由和网页。
 
+## API 端点
+
+| 方法与路径 | 对应按钮 | 用途 |
+| --- | --- | --- |
+| `POST /action-items/extract` | 规则提取 | 在本地按规则提取待办，不调用模型。 |
+| `POST /action-items/extract-llm` | LLM 提取 | 调用 Qwen 提取待办，需要按下文配置。 |
+| `GET /notes` | 列出笔记 | 不需要请求体，返回已保存的**原始笔记**，不是行动项。 |
+
+两个提取接口接收 JSON：`text` 是必填的笔记字符串（最多 10,000 个字符），`save_note` 是可选的布尔值，默认 `false`。例如：
+
+```json
+{"text": "- 周三前补齐登录页测试", "save_note": false}
+```
+
+规则提取的成功响应示例：
+
+```json
+{"items": ["周三前补齐登录页测试"], "note_id": null}
+```
+
+`items` 是行动项字符串数组；提取成功但没有待办时可以是 `[]`。`note_id` 是保存的原笔记 ID，未保存时为 `null`。只有 `save_note` 为 `true` 且提取成功才会保存原笔记，行动项不入库。空白笔记返回 `400`；Qwen 未配置或请求失败返回 `503`，模型返回格式不合法时返回 `502`。
+
+`GET /notes` 按 ID 从大到小返回笔记，每条包含 `id` 和 `content`。没有已保存笔记时返回 `[]`。例如，勾选保存并成功提取后，列表可能返回：
+
+```json
+[{"id": 1, "content": "- 周三前补齐登录页测试"}]
+```
+
+## 运行测试
+
 在同一个 Poetry 目录运行离线测试。测试使用临时数据库，不会更改网页练习数据：
 
 ```powershell
