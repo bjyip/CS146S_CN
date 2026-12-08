@@ -59,6 +59,7 @@
 | [Harness Engineering](chapters/harness-engineering.md) | 模型提出未经批准的操作时，谁来阻止执行？ | 任务约束表和运行边界验收记录 |
 | [AI 评测工程](chapters/eval-engineering.md) | 候选总分提高，但关键场景退步，能放行吗？ | 样例拆分、逐题结果和放行决定 |
 | [上下文工程](chapters/context-engineering.md) | 为什么换个会话，Agent 就按旧规格做了？ | 请求对照、修正后的上下文包和交接记录 |
+| [规格驱动开发（SDD）](chapters/spec-driven-development.md) | 发现旧客户端依赖时，该改规格、实现还是测试？ | 规格变更记录和逐条验收对照表 |
 | [RAG 与证据引用](chapters/rag-evidence.md) | 是没搜到证据、搜错了，还是回答超出了证据？ | 检索验收表和逐条引用核对表 |
 | [Loop Engineering](chapters/loop-engineering.md) | 一条已核实的反馈怎样推动下一版，什么时候该停？ | 跨版本改进记录、放行决定和条件式观察计划 |
 

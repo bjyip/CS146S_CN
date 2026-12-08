@@ -2,6 +2,8 @@
 
 [对应第 03 章：上下文与规格](../../../chapters/03-context-spec.md) | [对应第 07 章：测试与审查](../../../chapters/07-testing-review.md)
 
+想先练不依赖具体工具的规格变更和验收，可读 [SDD 独立专题](../../../chapters/spec-driven-development.md)。
+
 ## 1. 来源与阅读范围
 
 - 来源：[OpenSpec 官网](https://openspec.dev/)与 [Quickstart](https://openspec.dev/docs/quickstart)。

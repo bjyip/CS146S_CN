@@ -30,6 +30,8 @@
 
 ## 1. 课程定位
 
+2026-12-08 新增[规格驱动开发（SDD）](../chapters/spec-driven-development.md)独立专题。核对 GitHub 官方 Spec Kit 发布文章的四阶段流程、Kiro Specs 的核心结构与缺陷规格、Cucumber Gherkin 的 Given／When／Then 参考及 Birgitta Böckeler 的实践分类与局限；OpenSpec 沿用既有官网及 quickstart 笔记的核对范围。行业资料用于方法对照，不是新增指定阅读；前端兼容冲突及候选结果是教程模拟，未运行工具、模型或应用。
+
 2026-12-08 新增 [RAG 与证据引用](../chapters/rag-evidence.md)和 [Loop Engineering](../chapters/loop-engineering.md)两个独立专题。RAG 扩展自[前端实践路线](../chapters/pratic/frontend-to-ai.md)，用虚构规范检验检索和回答；Loop 沿用下方已核对的 Fall 2026 简介及[第 10 章漏提案例](../chapters/10-capstone.md#loop-engineering)，补跨版本交接与观察练习。没有新增指定阅读或课堂材料；练习是纸面扩展，不是模型、检索系统或上线实测。
 
 2026-12-08 新增 [AI 评测工程](../chapters/eval-engineering.md)和[上下文工程](../chapters/context-engineering.md)两个独立专题。前者串联第 07、09、10 章的评测与放行方法，后者复用第 03 章规格和已有长上下文失效解读。样例和答案是教程扩展，不增加指定阅读完成数，不是模型实测或课程新增周次。
