@@ -4,6 +4,8 @@
 
 ## 1. 来源与范围
 
+想练习怎样找出跨会话时丢失的规格，可读[上下文工程专题](../../../chapters/context-engineering.md)。
+
 - 原文：[How Long Contexts Fail](https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html)，Drew Breunig，2025-06-22。
 - 核对日期：2026-11-05。读取全文、四种失败定义及脚注；未独立读取底层 Gemini 报告、Databricks 实验、工具基准、多轮论文或图片，也未读取另一篇 How to Fix Your Context。
 - 页面标注 CC BY-NC 4.0；本篇保留归属并作中文教学转述，不归档全文。作者对其他研究的数字转述不是本教程复现实验。

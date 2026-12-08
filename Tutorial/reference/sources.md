@@ -30,6 +30,8 @@
 
 ## 1. 课程定位
 
+2026-12-08 新增 [AI 评测工程](../chapters/eval-engineering.md)和[上下文工程](../chapters/context-engineering.md)两个独立专题。前者串联第 07、09、10 章的评测与放行方法，后者复用第 03 章规格和已有长上下文失效解读。样例和答案是教程扩展，不增加指定阅读完成数，不是模型实测或课程新增周次。
+
 2026-12-08 新增独立专题 [Harness Engineering](../chapters/harness-engineering.md)。结合已有 Fall 2026 第 1 周解读与本次核对的 [Ryan Lopopolo 工程文章](https://openai.com/index/harness-engineering/)公开正文，讲解运行约束、证据与失败处置。文章是补充行业案例，不计指定阅读；未核验其内部数据、代码或效果，未复现。专题纸面案例为教程扩展，不是课程新增周次。
 
 2026-12-07 按[根 README 大纲](../../README.md#教学大纲)补入四项纸面方法：Fall 2025 第 3、6 周的 [Vibe Coding](../chapters/03-context-spec.md#vibe-coding)、第 7 周的 [AI 辅助文档维护](../chapters/07-testing-review.md#ai-documentation)，以及 Fall 2026 第 8 周的[后台调度](../chapters/06-repo-parallel.md#background-agent-scheduling)、第 9 周的[团队试点](../chapters/10-capstone.md#ai-team-pilot)。案例和判断口径均为教程扩展；未取得 Vibe Code 原帖或新的课堂材料，不增加指定阅读完成数，也不视为平台、模型或应用实测。
