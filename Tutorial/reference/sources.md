@@ -30,6 +30,8 @@
 
 ## 1. 课程定位
 
+2026-12-08 新增 [RAG 与证据引用](../chapters/rag-evidence.md)和 [Loop Engineering](../chapters/loop-engineering.md)两个独立专题。RAG 扩展自[前端实践路线](../chapters/pratic/frontend-to-ai.md)，用虚构规范检验检索和回答；Loop 沿用下方已核对的 Fall 2026 简介及[第 10 章漏提案例](../chapters/10-capstone.md#loop-engineering)，补跨版本交接与观察练习。没有新增指定阅读或课堂材料；练习是纸面扩展，不是模型、检索系统或上线实测。
+
 2026-12-08 新增 [AI 评测工程](../chapters/eval-engineering.md)和[上下文工程](../chapters/context-engineering.md)两个独立专题。前者串联第 07、09、10 章的评测与放行方法，后者复用第 03 章规格和已有长上下文失效解读。样例和答案是教程扩展，不增加指定阅读完成数，不是模型实测或课程新增周次。
 
 2026-12-08 新增独立专题 [Harness Engineering](../chapters/harness-engineering.md)。结合已有 Fall 2026 第 1 周解读与本次核对的 [Ryan Lopopolo 工程文章](https://openai.com/index/harness-engineering/)公开正文，讲解运行约束、证据与失败处置。文章是补充行业案例，不计指定阅读；未核验其内部数据、代码或效果，未复现。专题纸面案例为教程扩展，不是课程新增周次。
