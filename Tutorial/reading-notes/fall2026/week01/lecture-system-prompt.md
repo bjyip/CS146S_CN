@@ -2,6 +2,8 @@
 
 [教程目录](../../../README.md) | [第 02 章：请求剖面](../../../chapters/02-coding-agent.md#system-prompt-request) | [Skills 与规则](../../../chapters/05-skills-automation.md) | [本周作业](assignment-guide.md)
 
+想练习怎样设计和验收模型外的运行环境，可读[独立专题：Harness Engineering](../../../chapters/harness-engineering.md)。
+
 ## 来源与范围
 
 - 讲者：Mihail Eric；课堂日期：2026-09-24。

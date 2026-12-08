@@ -151,6 +151,8 @@ python -X utf8 -B Tutorial/chapters/pratic/ai_app_lab.py retrieval
 
 **迁移题：** 编辑工具要求版本一致且旧文本唯一。读 v5 后，编辑因匹配两处被拒绝；现在文件已变成 v6。只把匹配文本写得更长，可以直接再试吗？不可以。匹配更具体只解决「改哪处」，不能证明「依据的还是当前版本」。先重读；如果预算不足，就保留证据并停止。
 
+**独立专题：** [Harness Engineering](harness-engineering.md)用行动项预览练习怎样设计、验证和改进模型外面的运行环境。
+
 **下一章：** 本章解释 Agent 怎么根据反馈做事；[第 03 章](03-context-spec.md)接着讲应该给它哪些材料，以及怎样把需求写成可验证的规格。外部工具的设计与授权见[第 04 章](04-mcp-oauth.md)。
 
 **来源与选读：** [Anthropic 工程文章](https://www.anthropic.com/research/building-effective-agents)用于区分工作流和 Agent；[Claude Code 官方文档](https://code.claude.com/docs/en/how-claude-code-works)用于说明循环、会话与文件检查点。它们不是本章例子的实测报告。课程材料可查 [2025 课堂解读](../reading-notes/fall2025/week02/lecture-building-a-coding-agent.md)、[中文课件](../reference/slides/fall2025/week02-0929-building-a-coding-agent.pptx)及 [2026 系统提示课堂解读](../reading-notes/fall2026/week01/lecture-system-prompt.md)。排序案例和离线模拟是教程扩展；短任务反馈练习参考 [MIT Missing Semester](https://missing.csail.mit.edu/2026/agentic-coding/)。
