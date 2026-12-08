@@ -30,6 +30,10 @@
 
 ## 1. 课程定位
 
+2026-12-07 按[根 README 大纲](../../README.md#教学大纲)补入四项纸面方法：Fall 2025 第 3、6 周的 [Vibe Coding](../chapters/03-context-spec.md#vibe-coding)、第 7 周的 [AI 辅助文档维护](../chapters/07-testing-review.md#ai-documentation)，以及 Fall 2026 第 8 周的[后台调度](../chapters/06-repo-parallel.md#background-agent-scheduling)、第 9 周的[团队试点](../chapters/10-capstone.md#ai-team-pilot)。案例和判断口径均为教程扩展；未取得 Vibe Code 原帖或新的课堂材料，不增加指定阅读完成数，也不视为平台、模型或应用实测。
+
+2026-12-07 核对 [Fall 2026 官网课程简介](https://themodernsoftware.dev/)与[仓库根 README](../../README.md)：均点名 Loop Engineering；已读简介未给独立定义。第 10 章的[跨版本反馈闭环](../chapters/10-capstone.md#loop-engineering)为教程扩展。第 02 章的[请求剖面](../chapters/02-coding-agent.md#system-prompt-request)依据既有第 1 周转写解读，第 05 章的 [Web Skills](../chapters/05-skills-automation.md#web-skills)依据既有 browse.sh 首页与单条示例笔记。未取得新的课堂材料，不增加指定阅读完成数；新增练习均为纸面假例。
+
 00–10章的“迁移检查”及第10章的章节产物→M1–M5映射均为基于既有机制编写的公开教程扩展，不是新取得的课程资料、隐藏评测或执行证据。迁移答案用于核对理由与边界；本次未新增来源读取、视觉核验或模型、OAuth、应用、数据库、安全与恢复实验，指定阅读仍42/64、获取缺口仍22项。
 
 - [根 README](../../README.md)：课程目标、前置条件、时间投入及 2025/2026 大纲。

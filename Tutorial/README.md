@@ -38,15 +38,15 @@
 | --- | --- |
 | [00 学习准备：环境与验证方法](chapters/00-foundations.md) | 怎样准备环境、记录结果，避免误判实验成功？ |
 | [01 LLM 基础与应用方法](chapters/01-llm-prompting.md) | 模型怎样生成回答？怎样描述任务、检查结果并选择改进方法？ |
-| [02 Coding Agent：从理解目标到验证结果](chapters/02-coding-agent.md) | 编程智能体由什么组成？怎样调用工具、验证结果和处理失败？ |
-| [03 上下文与需求规格](chapters/03-context-spec.md) | 应该给 AI 哪些信息？怎样写清要求和验收标准？ |
+| [02 Coding Agent：从理解目标到验证结果](chapters/02-coding-agent.md) | 编程智能体由什么组成？[系统提示和工具](chapters/02-coding-agent.md#system-prompt-request)怎样进入请求，运行时怎样验证结果？ |
+| [03 上下文与需求规格](chapters/03-context-spec.md) | 应该给 AI 哪些信息？怎样[从快速原型转入规格和验收](chapters/03-context-spec.md#vibe-coding)？ |
 | [04 MCP、工具设计与 OAuth 授权](chapters/04-mcp-oauth.md) | 怎样设计工具、连接外部服务，并限制可访问的数据和操作？ |
-| [05 Skills、规则与自动化](chapters/05-skills-automation.md) | 怎样让 AI 按固定流程完成重复任务？ |
-| [06 仓库准备与并行开发](chapters/06-repo-parallel.md) | 怎样让 AI 更容易理解项目，并避免多个助手互相干扰？ |
-| [07 测试、评测与代码审查](chapters/07-testing-review.md) | 怎样判断代码正确、模型回答可靠？ |
+| [05 Skills、规则与自动化](chapters/05-skills-automation.md) | 怎样让 AI 按固定流程完成重复任务？[Web Skills](chapters/05-skills-automation.md#web-skills) 何时需要浏览器？ |
+| [06 仓库准备与并行开发](chapters/06-repo-parallel.md) | 怎样让 AI 更容易理解项目，并让[后台 Agent 接单和排队](chapters/06-repo-parallel.md#background-agent-scheduling)？ |
+| [07 测试、评测与代码审查](chapters/07-testing-review.md) | 怎样判断实现和模型回答是否可靠，并用证据[维护 AI 生成的文档](chapters/07-testing-review.md#ai-documentation)？ |
 | [08 安全与威胁建模](chapters/08-security.md) | 怎样找出信任边界，并验证系统能防止越权、凭据泄露和恶意指令？ |
 | [09 应用交付与运维](chapters/09-delivery-operations.md) | 怎样确认应用可用，上线后如何发现和处理故障？ |
-| [10 团队协作与综合项目](chapters/10-capstone.md) | 怎样把前面的做法串成可检查、可回退的开发流程？ |
+| [10 团队协作与综合项目](chapters/10-capstone.md) | 怎样把开发流程做成可检查、可回退的流程，并把[线上反馈带入下一版](chapters/10-capstone.md#loop-engineering)？ |
 
 每章先讲案例和核心原理，再提供练习与答案。正文保留理解和练习所需的内容，详细材料解读留在阅读笔记；进阶机制和真实实验按需选学。纸面练习帮助你理解方法，但不能证明应用已经运行成功。
 
@@ -92,7 +92,7 @@
 | 第 5 周：仓库准备 | 06 |
 | 第 6–7 周：代码审查与安全 | 07、08 |
 | 第 8 周：后台助手 | 06、09、10 |
-| 第 9–10 周：团队协作与开发自动化 | 09、10 |
+| 第 9–10 周：团队协作与开发自动化 | 09、10（含 [AI 团队试点](chapters/10-capstone.md#ai-team-pilot)） |
 
 ## 文档检查
 

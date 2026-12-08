@@ -1,6 +1,6 @@
 # browse.sh：浏览器 CLI 与一份 Web Skill 选读
 
-[Skills 与自动化](../../../chapters/05-skills-automation.md) · [安全](../../../chapters/08-security.md) · [测试与审查](../../../chapters/07-testing-review.md)
+[第 05 章：Web Skills](../../../chapters/05-skills-automation.md#web-skills) · [安全](../../../chapters/08-security.md) · [测试与审查](../../../chapters/07-testing-review.md)
 
 ## 来源与范围
 
